@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maria Mindal — Nude fine art photographer and Web3 artist based in Tallinn, Estonia. Contemporary photography exploring the body, nature, and transformation.">
+  <meta name="theme-color" content="#080808">
+  <title>Maria Mindal — Fine Art Photographer & Web3 Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Maria Mindal — Home">Maria Mindal</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="exhibitions.html">Exhibitions</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-bg">
+        <img src="assets/images/portrait/hero-cover.jpg" alt="Maria Mindal fine art self-portrait in bathtub, dramatic low-key lighting" width="1627" height="2034" fetchpriority="high">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Tallinn, Estonia</p>
+        <h1 class="hero-title">Maria Mindal</h1>
+        <p class="hero-subtitle">Nude fine art photographer &amp; Web3 artist exploring the body as landscape — where skin meets earth, light, and transformation.</p>
+        <div class="hero-actions">
+          <a href="collections.html" class="btn btn-primary">View Collections</a>
+          <a href="about.html" class="btn">About the Artist</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-labelledby="intro-heading">
+      <div class="container intro-grid reveal">
+        <div>
+          <p class="section-label">Artist Statement</p>
+          <h2 id="intro-heading" class="section-title">The body as<br>a living archive</h2>
+        </div>
+        <p>My work explores the relationship between the human body, nature, and transformation. Through nude photography, I create intimate images that invite viewers to understand and embrace the body rather than seek to perfect it — revealing the beauty of change and the stories written into the skin.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <div class="container">
+        <p class="section-label reveal">Selected Works</p>
+        <h2 id="featured-heading" class="section-title reveal">Featured Artworks</h2>
+        <div id="featured-grid" class="artwork-grid" role="list"></div>
+        <div style="margin-top: var(--space-lg); text-align: center;" class="reveal">
+          <a href="collections.html" class="btn">Explore All Collections</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band reveal" aria-labelledby="cta-heading">
+      <p class="section-label">Collect</p>
+      <h2 id="cta-heading" class="section-title">Available on leading NFT marketplaces</h2>
+      <p class="section-intro" style="margin: 0 auto var(--space-md);">Discover original fine art photography and digital editions on OpenSea, Manifold, Highlight, and Transient.</p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Maria Mindal. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/mariamindal" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="mailto:mariamindal@icloud.com">Email</a></li>
+        <li><a href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork viewer">
+    <button class="lightbox-close" aria-label="Close artwork viewer">&times;</button>
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
